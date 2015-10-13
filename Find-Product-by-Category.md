@@ -54,14 +54,3 @@
   ]
 }
 ```
- 
-* **Error Response:**
-
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** 
-```json
-{
-  "status": "fail",
-  "message": "Not found product."
-}
-```
