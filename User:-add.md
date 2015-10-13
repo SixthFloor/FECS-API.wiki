@@ -31,12 +31,12 @@
   "status": "success",
   "data": {
     "id": 21,
-    "firstName": "Nara",
+    "firstName": "Jobs",
     "lastName": "Surawit",
-    "joiningDate": 1444768977103,
+    "joiningDate": 1444755600000,
     "username": "11111",
     "password": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
-    "authenticate": null
+    "authenticate": []
   }
 }
 ```
