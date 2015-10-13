@@ -30,7 +30,7 @@
     "id": 0,
     "firstName": "Nara",
     "lastName": "Surawit",
-    "joiningDate": "1973-07-10",
+    "joiningDate": 1444768977103,
     "username": "liiuiil",
     "password": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
     "authenticate": [
