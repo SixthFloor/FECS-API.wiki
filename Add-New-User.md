@@ -29,31 +29,14 @@
 ```json
 {
   "status": "success",
-  "data": [
-    {
-      "id": 1,
-      "serialNumber": "KIS9987",
-      "name": "JL bed",
-      "price": 999.89,
-      "description": "This is the best.",
-      "dimensionDescription": "",
-      "category": {
-        "id": 1,
-        "name": "sofabed"
-      }
-    },
-    {
-      "id": 2,
-      "serialNumber": "KIS9989",
-      "name": "Nara Bed",
-      "price": 1090,
-      "description": "-",
-      "dimensionDescription": "-",
-      "category": {
-        "id": 1,
-        "name": "sofabed"
-      }
-    }
-  ]
+  "data": {
+    "id": 21,
+    "firstName": "Nara",
+    "lastName": "Surawit",
+    "joiningDate": 1444768977103,
+    "username": "11111",
+    "password": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+    "authenticate": null
+  }
 }
 ```
