@@ -42,7 +42,6 @@
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
     **Content:** 
 ```json
 {
