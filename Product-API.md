@@ -1,6 +1,6 @@
-**Product**
+**Find by Serial Number**
 ----
-  Returns json data about product.
+  Returns json data about a product.
 
 * **URL**
 
