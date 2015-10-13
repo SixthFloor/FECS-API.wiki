@@ -13,14 +13,11 @@
 
    **Required:**
  
-   None
+   `Username=[String]`
 
 * **Data Params** <br />
-   username:String, password:String, firstname:String, lastname:String
+   None
 
- ```json
-{"username": "11111", "password": "11", "firstName": "Jobs", "lastName":"Surawit"}
-```
 * **Success Response:**
 
   * **Code:** 200 <br />
