@@ -1,5 +1,5 @@
 
-  Returns json data about products.
+  Returns json data about user.
 
 * **URL**
 
