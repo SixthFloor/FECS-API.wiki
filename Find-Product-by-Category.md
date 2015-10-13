@@ -13,7 +13,7 @@
 
    **Required:**
  
-   `SerialNumber=[integer]`
+   `CategoeyName=[String]`
 
 * **Data Params**
 
