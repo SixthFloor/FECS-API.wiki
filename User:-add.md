@@ -19,14 +19,22 @@
    username:String, password:String, firstname:String, lastname:String
 ```json
 {"username": "11111", "password": "11", "firstName": "Nara", "lastName":"Surawit"}
+```
 
+* **Example Request:**
+```
+POST /api/user/new
+Content-type: application/json
+Content-length: 99
+Access-token: $TOKEN
+
+{"username": "11111", "password": "11", "firstName": "Nara", "lastName":"Surawit"}
 ```
 
 * **Success Response:**
-
-  * **Code:** 200 <br />
-    **Content:** <br />
 ```json
+HTTP/1.1 200 OK
+
 {
   "status": "success",
   "data": {
